@@ -61,6 +61,18 @@ Next command will deploy the built artifacts (pom.xml, .jar, -sources.jar) to th
 ```
 
 This allows maven to upload artifacts onto bintray. For this you must be in the tango-controls organization on bintray. Api key can be found in profile->Edit Profile->API Key.
+  
+If it is the first release, i.e. a new project has been added. A new package has to be added to tango-controls/maven repository (there is a big green button on the right - add package).
+
+Quote from bintray's [documentation](https://blog.bintray.com/2015/09/17/publishing-your-maven-project-to-bintray/):
+
+>  "Under the Maven repository create a new package for your project. The package is merely a logical container 
+> that   holds metadata about your project and annotates your files to allow Bintray to collect package and 
+> version   level statistics.
+> A good name for your package would be your main artifactId, but any name that logically identifies your project 
+> will do just as well".
+
+Without publishing the artifacts on the bintray, external users won't be able to build your projects.
 
 Once this is checked execute `mvn release:perform`. This builds the jars and uploads them to bintray. The resulting jars can be found in `target/checkout/{module}/target`.
 
