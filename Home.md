@@ -53,6 +53,7 @@ If you want to build a _fat-jar_, i.e. jar with all dependencies, use [maven-ass
          <executions>
               <execution>
                   <id>assembly</id>
+                  <!-- attach assembly to package maven phase -->
                   <phase>package</phase>
                   <goals>
                       <goal>single</goal>
