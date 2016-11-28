@@ -76,7 +76,7 @@ If you want to build a _fat-jar_, i.e. jar with all dependencies, use [maven-ass
             </plugin>
 ```
 
-Obviously the later is better for the end product, i.e. applications. Users will be able to simply download _fat-jar_ and run it using `java -jar <downloaded jar>`.
+The rule of thumb is to use _thin-jar_ for libraries and _fat-jar_ for applications. In the later case users will be able to simply download _fat-jar_ and run it using `java -jar <downloaded jar>`.
 
 To install a package into a local maven repo (`$HOME/.m2/repository` by default): `mvn clean install`
 
